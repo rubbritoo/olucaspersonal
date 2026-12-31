@@ -1,0 +1,24 @@
+# Lucas Brito Personal Trainer
+
+> Site do personal trainer Lucas Brito. Oferece personal presencial e consultoria online, com treino montado conforme a rotina e os objetivos de cada pessoa. O contato é pelo WhatsApp.
+
+## Serviços
+
+- [Personal presencial](https://olucaspersonal.com.br/#acompanhamento): orientação durante o treino e atenção à execução dos movimentos.
+- [Consultoria online](https://olucaspersonal.com.br/#acompanhamento): treino personalizado, planejamento conforme a rotina e acompanhamento online.
+
+## Páginas
+
+- [Início](https://olucaspersonal.com.br/): apresentação, fotos de antes e depois, modalidades, como começar e sobre o Lucas.
+- [Privacidade e cookies](https://olucaspersonal.com.br/privacidade.html): dados tratados e como pedir exclusão.
+- [Termos de uso](https://olucaspersonal.com.br/termos.html): regras de uso do site.
+
+## Contato
+
+- [WhatsApp](https://wa.me/557599538809)
+- [Instagram](https://www.instagram.com/olucaspersonal_/)
+
+## Observações
+
+- O site não publica preços nem cidade de atendimento.
+- As fotos de antes e depois são casos individuais, não garantia de resultado.
