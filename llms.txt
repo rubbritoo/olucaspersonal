@@ -10,8 +10,8 @@
 ## Páginas
 
 - [Início](https://olucaspersonal.com.br/): apresentação, fotos de antes e depois, modalidades, como começar e sobre o Lucas.
-- [Privacidade e cookies](https://olucaspersonal.com.br/privacidade.html): dados tratados e como pedir exclusão.
-- [Termos de uso](https://olucaspersonal.com.br/termos.html): regras de uso do site.
+- [Privacidade e cookies](https://olucaspersonal.com.br/privacidade): dados tratados e como pedir exclusão.
+- [Termos de uso](https://olucaspersonal.com.br/termos): regras de uso do site.
 
 ## Contato
 
