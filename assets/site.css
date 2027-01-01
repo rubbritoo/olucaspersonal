@@ -35,7 +35,7 @@ ul,ol{list-style:none}
 .pular:focus{top:1rem}
 
 /* títulos: entrelinha com folga para Ç, Ã e Ê */
-h1,h2,h3,.marca,.assinatura b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
+h1,h2,h3,.assinatura b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
 h1{font-size:clamp(2.9rem,1.2rem + 5.6vw,5.5rem);line-height:1.2}
 h1 .destaque{display:block;color:var(--azul-claro)}
 h2{font-size:clamp(2.25rem,1.5rem + 2.8vw,3.75rem);line-height:1.18}
@@ -46,8 +46,9 @@ h3{font-size:2rem;line-height:1.2}
 .topo{position:fixed;inset:0 0 auto;z-index:50;border-bottom:1px solid transparent;transition:background-color .25s var(--ease),border-color .25s var(--ease)}
 .topo.solido{background:var(--fundo);border-color:var(--linha)}
 .topo .caixa{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:var(--topo)}
-.marca{font-size:1.5rem;line-height:44px;white-space:nowrap}
-.marca span{color:var(--azul-claro)}
+.marca{display:flex;align-items:center;gap:.7rem;min-height:44px;flex:none}
+.marca .simbolo{height:44px;width:auto}
+.marca .nome{height:30px;width:auto}
 .menu{display:none;position:relative;gap:.25rem}
 .menu a{display:flex;align-items:center;min-height:44px;padding-inline:.9rem;font-size:.9rem;font-weight:600;color:var(--texto-2);transition:color .2s var(--ease)}
 .menu a:hover,.menu a[aria-current]{color:#fff}
@@ -158,6 +159,7 @@ h3{font-size:2rem;line-height:1.2}
 /* rodapé */
 .rodape{background:var(--superficie);padding-block:2.5rem;font-size:.9rem}
 .rodape .caixa{display:grid;gap:1.75rem}
+.rodape .logo{height:132px;width:auto;margin-bottom:.9rem}
 .rodape p{color:var(--texto-2)}
 .rodape nav{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;column-gap:2.5rem}
 .rodape nav a{display:flex;align-items:center;min-height:44px;font-weight:600}
@@ -179,7 +181,8 @@ h3{font-size:2rem;line-height:1.2}
 .texto strong{color:#fff;font-weight:600}
 .texto a{color:#fff;text-decoration:underline;text-decoration-color:var(--azul-claro);text-underline-offset:.25em}
 
-@media (max-width:420px){.topo .pequeno{padding-inline:.75rem;font-size:.8rem}}
+@media (max-width:420px){.topo .pequeno{padding-inline:.75rem;font-size:.8rem}.marca{gap:.5rem}.marca .simbolo{height:38px}.marca .nome{height:26px}}
+@media (max-width:359px){.marca .nome{display:none}}
 @media (min-width:768px){
   .abrir,.painel,.zap{display:none} /* no computador o botão do topo já fica sempre à vista */
   .menu{display:flex}
